@@ -151,14 +151,15 @@
               <p class="meta">Personal project, ongoing</p>
             </div>
             <div class="prose">
-              <p class="radar-lead">The goal: a turret placed in a room that builds a 3D map of it and tracks the people moving through it.</p>
+              <p class="radar-lead">The goal: a turret placed in a room that builds a 3D map of it and tracks several targets at once.</p>
               <p>Each tracked target keeps a number, a position and a speed, including when two paths cross.</p>
               <p>This project lets me deepen my Ada skills, a language used in aerospace, space and rail. The detection part is verified with SPARK.</p>
             </div>
             <ul class="points">
-              <li>Works on a simulated sensor: detection, tracking, 3D map in the browser</li>
+              <li>Works on a simulated sensor: detection, tracking, 3D map in the browser or in a desktop application</li>
               <li>Real-time tasks (Ravenscar), automated tests, SPARK proof and microcontroller build on every change</li>
-              <li>Next step: the hardware (radar sensors, STM32 board, motorised turret)</li>
+              <li>First test with a real 24 GHz radar sensor: one measurement frame captured, then decoded by the program</li>
+              <li>Next step: tracking on real measurements, then the STM32 board and the motorised turret</li>
             </ul>
             <p class="radar-links"><a class="text-link" href="https://st3id.github.io/radar_fw/" rel="noopener">Explore the 3D map</a> <a class="text-link" href="https://github.com/St3id/radar_fw" rel="noopener">Code on GitHub</a></p>
           </div>
@@ -171,10 +172,10 @@
             </figure>
             <figure class="radar-live">
               <div class="media">
-                <img src="../assets/img/radar-veille-920.webp" srcset="../assets/img/radar-veille-480.webp 480w, ../assets/img/radar-veille-920.webp 920w" sizes="(max-width: 860px) 90vw, 46vw" width="920" height="690" alt="Room drawn as a green point cloud, with three tracked people and their speed arrows" loading="lazy">
+                <img src="../assets/img/radar-veille-920.webp" srcset="../assets/img/radar-veille-480.webp 480w, ../assets/img/radar-veille-920.webp 920w" sizes="(max-width: 860px) 90vw, 46vw" width="920" height="690" alt="Room drawn as a green point cloud, with three tracked targets and their speed arrows" loading="lazy">
                 <canvas class="room-sim" aria-hidden="true"></canvas>
               </div>
-              <figcaption>The goal: the room in 3D with tracked people on top</figcaption>
+              <figcaption>The goal: the room in 3D with tracked targets on top</figcaption>
             </figure>
           </div>
         </div>
