@@ -929,9 +929,8 @@ figure figcaption {
 }
 
 .tsr-figure .media {
-  /* photo d'origine très large et peu définie : on garde ses proportions plutôt
-     que de la recadrer (elle serait agrandie et floue) */
-  aspect-ratio: 695 / 243;
+  /* photo très large : on garde ses proportions plutôt que de la recadrer */
+  aspect-ratio: 1828 / 638;
 }
 
 .tsr-text {

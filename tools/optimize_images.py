@@ -29,7 +29,7 @@ CROPS = {"portrait": (4 / 5, 0.48)}
 SOURCES = {
     "portrait-waga-2026.jpg": "portrait",
     "Waga_Energy_Homepage-pic_1920x957.jpg": "waga-wagabox",
-    "Système Automatisé de Transport sur Rail.png": "transport-rail",
+    "banc-traitement-retouche.png": "banc-traitement",
     "Projet Robot Suiveur de ligne.jpg": "robot",
     "Projet robot suiveur de ligne schéma.jpg": "robot-schema",
     "Robot suiveur de ligne photo de case.png": "robot-piste",
