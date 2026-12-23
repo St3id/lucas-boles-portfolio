@@ -475,6 +475,7 @@ figure figcaption {
 
 .hero-body .lead {
   margin-top: 0;
+  max-width: 40ch;
 }
 
 /* ligne de rôle : ce que fait la personne, juste sous le nom */

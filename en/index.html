@@ -32,7 +32,7 @@
   <meta name="theme-color" content="#f2f2ee">
 
   <link rel="preload" href="../assets/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/main.css?v=53e58f5c">
+  <link rel="stylesheet" href="../assets/css/main.css?v=8b13b5c7">
 
   <script type="application/ld+json">
   {
@@ -42,12 +42,21 @@
     "url": "https://st3id.github.io/lucas-boles-portfolio/en/",
     "image": "https://st3id.github.io/lucas-boles-portfolio/assets/img/portrait-960.webp",
     "jobTitle": "Automation apprentice",
+    "description": "Looking for a 3-year engineering degree apprenticeship from September 2027, in embedded systems or automation.",
     "worksFor": { "@type": "Organization", "name": "Waga Energy" },
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "IUT 1 - Université Grenoble Alpes" },
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "IUT 1 - Université Grenoble Alpes" },
     "email": "mailto:boleslcc@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Crolles", "postalCode": "38920", "addressCountry": "FR" },
-    "knowsAbout": ["Embedded systems", "Industrial automation", "SCADA", "Ignition", "TIA Portal", "Control Expert", "Modbus TCP", "MQTT", "Ada", "SPARK"],
-    "sameAs": ["https://www.linkedin.com/in/lucasboles/"]
+    "knowsAbout": ["Embedded systems", "Industrial automation", "SCADA", "Ignition", "PcVue", "Canary Labs", "TIA Portal", "Control Expert", "Modbus TCP", "MQTT", "SPC", "KiCad", "ESP32", "C", "Python", "SQL", "Docker", "Ada", "SPARK"],
+    "knowsLanguage": ["French", "English (C1, Bright Language 2025; TOEIC 885/990, 2026)", "Spanish (B1)"],
+    "seeks": {
+      "@type": "Demand",
+      "name": "Engineering degree apprenticeship, 3 years",
+      "description": "French engineering degree as an apprentice, schedule set by the school. Target schools: Grenoble INP - Esisar, Grenoble INP - Phelma, Polytech Grenoble, Polytech Annecy-Chambéry, INSA Lyon, CPE Lyon, Mines Saint-Étienne.",
+      "availabilityStarts": "2027-09-01",
+      "areaServed": ["Grenoble", "Valence", "Lyon", "Chambéry", "Annecy"]
+    },
+    "sameAs": ["https://www.linkedin.com/in/lucasboles/", "https://github.com/St3id"]
   }
   </script>
   <script src="../assets/vendor/gsap.min.js" defer></script>
@@ -85,7 +94,7 @@
         </h1>
         <div class="hero-body">
           <p class="hero-role">Embedded systems and automation</p>
-          <p class="lead">Automation apprentice at Waga Energy (Siemens PLCs, Ignition SCADA) and third-year student in electrical engineering and industrial computing. Looking for a 3-year engineering degree apprenticeship starting <strong>September 2027</strong>.</p>
+          <p class="lead">Automation apprentice at Waga Energy (Siemens PLCs, Ignition SCADA) and third-year student in electrical engineering and industrial computing. Looking for a 3-year <strong>engineering degree apprenticeship</strong> starting <strong>September 2027</strong>.</p>
           <div class="hero-actions">
             <a class="button" href="#contact">Get in touch <span class="arrow" aria-hidden="true">&rarr;</span></a>
             <a class="text-link" href="../assets/docs/cv-lucas-boles.pdf" download>Download my CV (PDF, French)</a>
@@ -113,17 +122,17 @@
       </figure>
       <div class="grid">
         <div class="now-intro prose">
-          <p class="lead">I have been with Waga Energy's EIA team (Electrical, Instrumentation, Automation) since April 2026, first as an intern, now as an apprentice until July 2027.</p>
+          <p class="lead">I work in Waga Energy's EIA team (Electrical, Instrumentation, Automation): as an intern from April to June 2026, then as an apprentice from September 2026 to July 2027.</p>
           <p>Waga Energy turns landfill gas into biomethane that is fed into the natural gas grid. Founded in Grenoble in 2015, the company upgrades the gas on site with its WAGABOX units, which combine membrane filtration and cryogenic distillation. Its units run in Europe and North America.</p>
         </div>
         <div class="now-roles">
           <article class="role">
             <h3>Automation apprentice</h3>
             <p class="meta">September 2026 - July 2027</p>
-            <p>Development of the Ignition SCADA for site PCs, used for weekly reports: Python scripting and screen design, with the goal of a global supervision of all units. Data flows through an MQTT broker and services run in Docker containers.</p>
-            <p>Alongside that, building a demonstrator for the operations team on top of the Canary Labs historian, the database that keeps the measurement history of each site.</p>
+            <p>Building a supervision system on Ignition Perspective: process screens and alarms. Data comes from an MQTT broker and from the Canary Labs historian, the database that keeps the measurement history. Services run in Docker containers.</p>
+            <p>Alongside that, developing statistical control charts (SPC) in Python, to spot when a measurement starts to drift. They are assessed on real historical data.</p>
             <ul class="tool-list" aria-label="Tools">
-              <li>Ignition</li><li>Python</li><li>Canary Labs</li><li>MQTT</li><li>Docker</li>
+              <li>Ignition</li><li>Python</li><li>SPC</li><li>Canary Labs</li><li>MQTT</li><li>Docker</li>
             </ul>
           </article>
           <article class="role">
@@ -154,7 +163,7 @@
               <p class="radar-lead">The goal: a turret placed in a room that builds a 3D map of it and tracks several targets at once.</p>
               <p>The program works in four steps: measure, detect (tell echoes from noise), track each target by estimating its position between two measurements, then build and display the 3D map.</p>
               <p>Each tracked target keeps a number, a position and a speed, including when two paths cross.</p>
-              <p>This project lets me deepen my Ada skills, a language used in aerospace, space and rail. The detection part is verified with SPARK.</p>
+              <p>I started this project in June 2026 to learn Ada, a language used in aerospace, space and rail. Detection is proven with SPARK: whatever data comes in, this part does not crash.</p>
             </div>
             <ul class="points">
               <li>Works on a simulated sensor: detection, tracking, 3D map in the browser or in a desktop application</li>
@@ -239,14 +248,14 @@
           </figure>
           <div class="tsr-text">
             <div class="project-head">
-              <h3 id="p-tsr">Automated rail transport system</h3>
-              <p class="meta">IUT 1, Grenoble Alpes University - October to November 2025</p>
+              <h3 id="p-tsr">Surface treatment line</h3>
+              <p class="meta">IUT 1, Grenoble Alpes University - September to October 2025</p>
             </div>
             <div class="prose">
               <p>Two carriages move coded baskets between chemical treatment tanks.</p>
               <p>Functional analysis, GRAFCET charts, alarm and drive handling, then programming a Schneider M340 PLC in Control Expert (Ladder) and an HMI in Vijeo Designer. Validated on a test bench.</p>
               <p><a class="text-link" href="../assets/docs/analyse-fonctionnelle-transport-rail.pdf">Read the functional analysis (PDF in French, 3.9 MB)</a></p>
-              <p class="meta">Mostly written by me, in the format required by our teacher, who works at AI - Automatique &amp; Industrie: the header and footer are that company's.</p>
+              <p class="meta">Mostly written by me, in the format required by our teacher, who works at Automatique &amp; Industrie: the header and footer are that company's.</p>
             </div>
           </div>
         </div>
@@ -301,9 +310,9 @@
         <div class="path-col">
           <h3>Education</h3>
           <ol class="path-list" role="list">
-            <li class="is-next"><span class="when">Sept. 2027</span><span class="what">Engineering degree apprenticeship, 3 years<span class="where">Currently looking</span></span><span class="detail">Target schools: Grenoble INP - Esisar (Valence), Grenoble INP - Phelma, Polytech Grenoble (E2i) and Annecy-Chambéry, INSA Lyon, CPE Lyon, Mines Saint-Étienne</span></li>
+            <li class="is-next"><span class="when">Sept. 2027</span><span class="what">Engineering degree apprenticeship, 3 years<span class="where">Applications under way, schedule set by the school</span></span><span class="detail">Target schools: Grenoble INP - Esisar (Valence), Grenoble INP - Phelma, Polytech Grenoble (E2i) and Annecy-Chambéry, INSA Lyon, CPE Lyon, Mines Saint-Étienne</span></li>
             <li><span class="when">2024 - 2027</span><span class="what">Bachelor of Technology (BUT), Electrical Engineering and Industrial Computing<span class="where">IUT 1, Grenoble Alpes University</span></span><span class="detail">Automation and Industrial Computing track, final year as an apprentice</span></li>
-            <li><span class="when">2024</span><span class="what">French baccalaureate, mention assez bien (average 12 to 14 out of 20)<span class="where">Lycée Marie Reynoard, Villard-Bonnot</span></span><span class="detail">Maths, physics and life sciences</span></li>
+            <li><span class="when">2024</span><span class="what">French baccalaureate, mention assez bien (average 12 to 14 out of 20)<span class="where">Lycée Marie Reynoard, Villard-Bonnot</span></span><span class="detail">Majors: maths and life sciences</span></li>
           </ol>
         </div>
         <div class="path-photos">
@@ -334,6 +343,7 @@
           <div><dt>Electronics</dt><dd>KiCad, ESP32, STM32, Arduino</dd></div>
           <div><dt>Languages</dt><dd>C, Python, Ada/SPARK</dd></div>
           <div><dt>Tools</dt><dd>Docker, Git, SQL</dd></div>
+          <div><dt>Testing and measurement</dt><dd>Factory acceptance tests (FAT), statistical control charts (SPC)</dd></div>
           <div><dt>English</dt><dd>C1 level - Bright Language (2025), TOEIC 885/990 (2026)</dd></div>
           <div><dt>Spanish</dt><dd>B1 level</dd></div>
         </dl>
@@ -373,7 +383,7 @@
     <section class="contact" id="contact" aria-labelledby="titre-contact">
       <div class="wrap grid">
         <h2 class="section-title" id="titre-contact">Get in touch</h2>
-        <p class="lead">I am looking for a 3-year engineering degree apprenticeship from September 2027, in embedded systems or automation. Aerospace, space and defence interest me most.</p>
+        <p class="lead">I am looking for a 3-year engineering degree apprenticeship starting in September 2027, in embedded systems or automation. I would like to design a whole system, from the sensor to the screen. Aerospace, space and defence interest me most.</p>
         <p class="contact-mail"><a href="mailto:boleslcc@gmail.com?subject=Engineering%20apprenticeship%202027">boleslcc@gmail.com</a></p>
         <div class="contact-actions">
           <a class="button" href="mailto:boleslcc@gmail.com?subject=Engineering%20apprenticeship%202027">Send an email <span class="arrow" aria-hidden="true">&rarr;</span></a>
